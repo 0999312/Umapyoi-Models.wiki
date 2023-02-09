@@ -7,3 +7,7 @@
 # Youtube
 
 [ArtsByKev's Blockbench Tutorials](https://www.youtube.com/playlist?list=PLvULVkjBtg2SezfUA8kHcPUGpxIS26uJR)  
+
+***
+# 建模风格指导
+[MasterianoX's Minecraft Modelling & Texturing Tips 原文](https://mcmodels.net/how-to-tutorials/blockbench-tutorials/minecraft-modelling-texturing-tips/)  
