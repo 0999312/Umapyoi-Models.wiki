@@ -9,6 +9,7 @@ BlockBench 官方Wiki站点：https://www.blockbench.net/wiki
 
 [酒石酸菌的BlockBench教程](https://www.bilibili.com/video/BV1fk4y127qg)  
 [BlockBench教程](https://www.bilibili.com/video/BV18i4y1L7Lv)  
+[Minecraft 风格指南（MasterianoX's Minecraft Modelling & Texturing Tips译文）](https://www.bilibili.com/read/cv13004933)
 
 ***
 # Youtube
